@@ -60,11 +60,10 @@ Hij houd er van om een grapje te maken en is niet voorzichtig in zijn woorden ke
 
 Flapuit Notities:
 ```
-Hoe maak je gebruik van een computer:
 
-- Game muis ( hoge DPI voor kleine bewegingen) knoppen zitten ook niet direct gelijk waardoor dit makkelijker is. hierdoor kan hij met 1 hand op de linker en de rechter te klikken.
-- Meganisch toetsenbord voor weinig knoppen
-- als die veel typt een draadloos toetsenbord zonder travel
+Gebruikt game muis met hoge dpi en mechanisch toetsenbord (weinig toetsen nodig) of draadloos toetsenbord waar niet veel kracht voor nodig is.
+
+als die veel typt een draadloos toetsenbord zonder travel, zodat de knoppen dicht bij elkaar zitten.
 
 Combinatie van toesten is moeilijk te doen. zoals ctrl + c etc
 
@@ -78,6 +77,8 @@ Dragon-speech software. ( alleen erg moeilijke learning curve )
 
 Snel opgehouden met software omdat het niet in het nederlands
 
+Vind emoties moeilijk in te schatten omdat mensen emoties verschillend ervaren
+
 Veel is dus engels waardoor het moeilijker is.
 
 chat voornamelijk met bekende mensen en gamed veel RPG's hiermee maakt hij dungeons and dragons met mensen. via camera
@@ -87,6 +88,8 @@ Vind camera juist leuk! Hij vind de kleuren nog wel lastig. je moet kijken of je
 Houding van eric veranderd niet heel veel. zou leuk zijn als er wat mee gedaan kan worden, maar is niet heel relevant voor eric.
 
 aanslag gevoeligheid vind die erg interessant.
+
+
 ```
 
 ## Wat ga ik aankomende werk dagen doen:
