@@ -70,3 +70,14 @@ Eric is gezellige/grappige man die erg houd van praten en in zijn vrije tijd wel
 > Add Nonsense
 
 Bij dit principe moet je denken over hoe je functionaliteiten in een leuk jasje kan zetten. Hierbij ga ik dus proberen `nonsense` toe te voegen om de ervaring voor eric nog fijner/leuker te maken. Dit wil ik gaan doen door middel van animaties, geluiden en de applicatie in een thema zetten waar Eric intresse in heeft.
+
+
+## Wat zijn de volgende stappen?
+
+- Twee nieuwe demo's creëren voor Eric om te testen.
+- `Comic speech bubbles` implementeren en testen of dit bruikbaar is.
+- Het versturden via de emotie knoppen werkend krijgen
+- Volgende test sessie voorbereiden
+  - Vragen verzinnen
+  - Demo live zetten
+- Readme bijwerken en extra informatie toevoegen.
