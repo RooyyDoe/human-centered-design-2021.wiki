@@ -1,0 +1,1 @@
+Hier ga ik alle Design principles uitleggen i.v.m Eric
