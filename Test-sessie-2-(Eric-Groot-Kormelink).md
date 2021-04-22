@@ -8,24 +8,26 @@ Tijdens het tweede gesprek met Eric heeft iedereen van onze groep een eigen demo
 
 ### Extra vragen
 
-> #### Ik wil graag beter begrijpen welke aspecten van de chat ervaring voor jou het meest belemmerend zijn ( hiervoor heb ik een paar opties voor mijzelf opgeschreven )
-    - Is dat de fase van het zelf bedenken wat voor emoticon je moet kiezen om jezelf beter te uiten?
-    - Of de ervaring dat mensen niet zo goed begrijpen wat je stuurt
-    - Of dat je chat berichten verkeerd worden opgepakt
-    - Of dat je het bereik van de emoticons niet groot genoeg vind om jezelf duidelijker te maken
+> ### Ik wil graag beter begrijpen welke aspecten van de chat ervaring voor jou het meest belemmerend zijn ( hiervoor heb ik een paar opties voor mijzelf opgeschreven )
 
 Intentie van een chat bericht kan bijvoorbeeld grappig bedoeld zijn, maar kan heel erg uit context vallen bij het gebruik van bijvoorbeeld een emoticon. Ook kunnen berichten soms uit context worden opgevat en dan ben je snel alweer heel veel berichten verder om dit te hebben goed gepraat met de andere persoon.
 
+---
 
-> #### Vind je het vervelend dat er zoveel emoticons zijn om uit te kiezen of denk je eerder dat er te weinig zijn om jezelf goed te kunnen uiten?
+
+> ### Vind je het vervelend dat er zoveel emoticons zijn om uit te kiezen of denk je eerder dat er te weinig zijn om jezelf goed te kunnen uiten?
 
 Emoticons heeft die niet zo zeer veel problemen mee hij vind alleen dat er veelte veel zijn en hij is veelte lang bezig met het uitzoeken voor de juiste emoticon bij het bericht. En wanneer die dan uiteindelijk het bericht heeft gestuurd kan dit alsnog verkeerd overkomen bij de andere persoon.
 
-> #### - Hoe navigeer jij het fijnste in je browser? (Als hij toetsenbord kiest welke knoppen? En anders muis)
+---
+
+> ### Hoe navigeer jij het fijnste in je browser? (Als hij toetsenbord kiest welke knoppen? En anders muis)
 
 Eric vertelde ons dat hij makkelijk met de muis kan navigeren. Hij kan heel lastig toest combinaties doen op zijn toetsenbord door zijn beperking, maar het gebruiken van de muis gaat hem makkelijk af. Ook vind hij het lastig om een knop ingedrukt te houden en vind het altijd fijn als hij zo min mogelijk dingen moet aanklikken, voordat er iets gebeurd.
 
 Het omgaan met typen gaat hem ook makkelijk af.
+
+---
 
 ## Demo tijd
 
@@ -51,7 +53,7 @@ In deze applicatie kan Eric zijn body language aangeven door middel van het sele
 
 De chat berichten zullen verschillende functionaliteiten bevatten. Het bevatten van verschillende lettertypes en de chat bubbels wil ik gaan baseren op de `comic chat bubbles` om op deze manier nog beter de emotie over te kunnen brengen. Ook wil ik gebruik maken van extra animaties/geluiden wanneer de chat berichten worden verzonden. Al deze functionaliteiten bij elkaar zouden moeten helpen om Eric zijn body language zo goed mogelijk over te laten komen.
 
-## 4 Exclusive Design Principes
+## 4 Eerste opzet `Exclusive Design Principes`
 
 > Study Situation
 
