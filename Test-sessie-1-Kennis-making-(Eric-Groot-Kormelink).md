@@ -9,7 +9,7 @@ Eric is een ontwerper van 48 jaar. Hij heeft gestudeerd aan de HKU, interaction 
 
 Eerste test sessie met Eric
 
-Als groep hebben wij verschillende opties bedacht wat relevant kan zijn voor het tonen van emoties tijdens een chat gesprek.
+Als groep hebben wij verschillende opties bedacht wat relevant kan zijn voor het tonen van `body language` tijdens een chat gesprek.
 
 - Kleine tekst onder het chat berichtje dat is gebaseerd op het gevoel van de gebruiker wanneer hij/zij dit bericht typt. (Ik voel me zo…) sub teksten
 - Snapchat/email bitmoji
@@ -18,12 +18,12 @@ Als groep hebben wij verschillende opties bedacht wat relevant kan zijn voor het
 - Gifs die uitdrukking van body language laten zien.
 - Door middel van face recognition de emoties herkennen van een persoon wanneer hij/zij het bericht typt. en deze dan van kleur veranderen gebaseerd op de emotie.
 
-De aantal vragen die wij hebben opgesteld voor Eric. Deze vragen zijn voornamelijk gebaseerd op onze cases en een aantal vragen die wat persoonlijker gericht waren op Eric. Op deze manier kunnen wij wat meer over hem te weten komen.
+De aantal vragen die wij hebben opgesteld voor Eric. Deze vragen zijn voornamelijk gebaseerd op onze cases en een aantal vragen die wat persoonlijker gericht waren op Eric.
 
 Vragen voor Eric:
 > ## Wat vind u vervelend aan het gebruik van emoji’s en gifs?
 
-Tijdens het chatten wordt je altijd heel snel overladen met emoji's of gifs. Deze gebruikt hij zelf bijna niet. Hij vind dat er veelste veel verschillende emoties bestaan en dat sommige leeftijds groepen niet eens weten wat deze betekenen. Ook gebruiken mensen ze dus vaak achter een chat bericht om er meer context aan te geven. Dit kan ook verkeerd worden opgevat wanneer mensen hier teveel over gaan nadenken. Als je dit vergelijkt met body language is het veel fijner om elkaar te zien, zodat je daadwerkelijk kan zien wat iemand zijn emotie is wanneer er wat gezegd wordt. 
+Tijdens het chatten wordt je altijd heel snel overladen met emoji's of gifs. Deze gebruikt hij zelf bijna niet. Hij vind dat er veelste veel verschillende emoties bestaan en dat sommige leeftijds groepen niet eens weten wat deze betekenen. Ook gebruiken mensen ze dus vaak achter een chat bericht om er meer context aan te geven. Dit kan ook verkeerd worden opgevat wanneer mensen hier teveel over gaan nadenken. Als je dit vergelijkt met `body language` is het veel fijner om elkaar te zien, zodat je daadwerkelijk kan zien wat iemand zijn emotie is wanneer er wat gezegd wordt. 
 
 Het grootste punt waar hij over valt met emoticons is dat ze verwarrin brengen tijdens het chatten met elkaar.
 
@@ -96,7 +96,7 @@ aanslag gevoeligheid vind die erg interessant.
 
 - Concept verzinnen en hierover itereren met school genoten.
 - Zorgen dat er een testbaar prototype aanwezig is
-   - Het verzinnen van een scenario voor Eric.
+   - Het verzinnen van een user-scenario voor Eric.
    - Opschrijven wat ik belangrijk vind om goed te testen.
-- Als ik extra vragen heb deze stellen
+- Als ik extra vragen heb deze opschrijven en stellen
 - Alle feedback die ik krijg tijdens de tweede test opschrijven in het volgende test plan.
