@@ -2,9 +2,9 @@
 
 `study situation` houdt in dat je de gebruiker en zijn/haar context bestudeerd. Je kijkt hier hoe deze persoon zich gedraagt en wat voor verschillende tools die bijvoorbeeld gebruikt. Ook moet je tijdens deze fase opletten hoe de gebruiker deze tools gebruikt en waarom die deze tools nodig heeft.
 
-Tijdens de eerste test sessie hadden we natuurlijk een aantal vragen opgesteld om wat meer te weten te komen over Eric. Veel aannames die ik op dat moment had waren niet waar. Ik dacht in eerste instantie dat Eric veel moeite had met het gebruik maken van de digitale tools zoals een toetsenbord of muis. Dit was uiteindelijk totaal niet het geval en kan Eric hier geweldig mee overweg. Hij kan goed ze muis bewegen en het lukt ook om te klikken en daarnaast kan die ook nog gewoon normaal typen op zijn toetsenbord. 
+Tijdens de eerste test sessie hadden we natuurlijk een aantal vragen opgesteld om wat meer te weten te komen over Eric. Veel aannames die ik op dat moment had waren niet waar. Ik dacht in eerste instantie dat Eric veel moeite had met het gebruik maken van de digitale tools zoals een toetsenbord of muis. Dit was uiteindelijk totaal niet het geval en kan Eric hier geweldig mee overweg. Hij kan goed ze muis bewegen en het lukt ook om te klikken en daarnaast kan die ook op een normale manier typen op zijn toetsenbord. 
 
-Hij heeft wel moeite met toets-combinaties en het lang ingedrukt houden van zijn muis knop. Dit was overigens niet iets wat in mijn concept nodig was. Wanneer hij van zijn muis naar het toetsenbord moet gaan heeft hij hier wel eens moeite mee. De oplossing voor hem zou dus zijn om veel met de muis te kunnen doen. Hierbij is hij ook bezig met een spraakherkenning systeem en zou dit in de toekomst een geweldige oplossing voor hem zijn.
+Hij heeft wel moeite met toets-combinaties en het lang ingedrukt houden van zijn muis knop. Dit was overigens niet iets wat in mijn concept nodig was. Als hij van zijn muis naar het toetsenbord moet gaan kan dit soms vermoeiend zijn. De oplossing voor hem zou dus zijn om veel met de muis te kunnen doen. Hierbij is hij ook bezig met een spraakherkenning systeem en zou dit in de toekomst een geweldige oplossing voor hem zijn.
 
 ---
 
@@ -32,6 +32,11 @@ Eric en ik hebben samen een gelijke hobby en dat is gamen. We houden in dat opzi
 
 Bij `add nonsense` kijk je naar functionaliteiten leuker maken voor de gebruiker. Je probeert dus onnodige dingen toe te voegen wat de ervaring voor de test persoon leuker maakt en een glimlach op het gezicht kan toveren. Het doel is natuurlijk om het product zo leuk mogelijk te maken voor de gebruiker. Hierbij kan je denken aan extra geluiden, afbeeldingen of animaties toe te voegen.
 
+Ik heb voor Eric een `comic` / `normaal` chat toggle gemaakt, waardoor Eric en zijn vrienden ook met `comic speech bubbles` kunnen praten met elkaar. Dit wilde Eric ook graag zien op de telefoon, maar daar ben ik niet aan toegekomen. Wanneer Eric er zin in heeft kan hij een `speech bubble` sturen, maar de chat zou voornamelijk gebruikt worden met de standaard `emotie` knoppen.
+
+Als er op de `emotie` knoppen wordt gedrukt komt er een bericht in het scherm met hierbij een specifieke `lettertype`, `animatie` en `emotie status`. Je weet pas hoe dit eruit ziet wanneer je een bericht hebt gestuurd. Ik heb hiervoor dus een `tooltip` toegevoegd aan de `emotie` knoppen. Als je over de knoppen heen gaat met je muis, zal er een `tooltip` verschijnen die een `voorbeeld` bericht laat zien. Op deze manier weet Eric hoe zijn berichten eruit gaan zien, voordat hij deze daadwerklijk stuurt.
+
+Bij een chat applicatie heb je meestal een functionaliteit waarbij je een `spraak` bericht kan opnemen en deze versturen. Ik wilde voor Eric een gelijke functionaliteit maken alleen dan is het een automatische bericht typer inplaats van een daadwerklijke `spraak` bericht. Eric kan een `spraak` bericht opnemen en deze wordt dan omgezet in tekst en kan hij plakken in zijn berichten veld. Op deze manier hoeft Eric zijn hand niet meer van zijn muis af te halen 
 
 
 
