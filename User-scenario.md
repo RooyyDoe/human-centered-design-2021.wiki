@@ -6,16 +6,16 @@ Eric is een ontwerper van 48 jaar. Hij heeft gestudeerd aan de HKU, interaction 
 
 ## User Scenario
 
-> Eric is een ontwerper van 48 jaar. Eric vind het soms moeilijk om zichzelf te uiten via chat berichten. Als hij bijvoorbeeld een grappig chat bericht naar iemand stuurt kan dit heel anders worden opgevat, omdat je geen `body language` kan zien. Hij is dan vaak langer bezig met oplossen van het probleem dat hierdoor ontstaat dan daadwerkelijk met die persoon een gesprek voeren. Eric wilt daarom betere en krachtigere tools om emotie en body language over te brengen in chat apps zoals Signal.
+> Eric is een ontwerper van 48 jaar. Eric vindt het soms moeilijk om zichzelf te uiten via chat berichten. Als hij bijvoorbeeld een grappig chat bericht naar iemand stuurt, kan dit heel anders worden opgevat, omdat je geen `body language` kan zien. Hij is dan vaak langer bezig met oplossen van het probleem dat hierdoor ontstaat dan daadwerkelijk met die persoon een gesprek voeren. Eric wil daarom betere en krachtigere tools om emotie en body language over te brengen in chat apps zoals Signal.
 
 ### What-section
 
-Eric wilt betere en krachtigere tools om emotie en body language over te brengen in chat apps. Met deze krachtige tools kan hij makkelijker praten met zijn vrienden en zullen ze hem niet verkeerd begrijpen.
+Eric wil betere en krachtigere tools om emotie en body language over te brengen in chat apps. Met deze krachtige tools kan hij makkelijker praten met zijn vrienden en zullen ze hem niet verkeerd begrijpen.
 
 ### How-section
 
-Eric houdt van veel en duidelijke feedback als hij bezig is met een applicatie. Ook maakt hij veel gebruik van zijn computer dus is mobile first niet de eerste prioriteit. Ook vind hij het fijn om zijn hand op de muis te houden, zodat hij deze zo min mogelijk hoeft op te tillen en te verplaatsen.
+Eric houdt van veel en duidelijke feedback als hij bezig is met een applicatie. Ook maakt hij veel gebruik van zijn computer dus is mobile first niet de eerste prioriteit. Ook vindt hij het fijn om zijn hand op de muis te houden, zodat hij deze zo min mogelijk hoeft op te tillen en te verplaatsen.
 
 ### Why-section
 
-Eric wordt soms verkeerd begrepen tijdens het chatten met zijn vrienden. Hierdoor is hij vaak langer bezig met het goedmaken of rechtpraten van deze misverstanden dan het daadwerkelijk chatten met zijn vrienden. Dit is uiterst vervelend en wilt hiervoor een oplossing.
+Eric wordt soms verkeerd begrepen tijdens het chatten met zijn vrienden. Hierdoor is hij vaak langer bezig met het goedmaken of recht praten van deze misverstanden dan het daadwerkelijk chatten met zijn vrienden. Dit is uiterst vervelend en hij wil hiervoor een oplossing.
