@@ -1,4 +1,4 @@
-Mijn demo bestond uit drie verschillende functionaliteiten die ik getest wilden hebben door Eric. Tijdens het eerste test vertelde Eric verschillende opties die je kon gebruiken in chat om emotie over te laten komen aan de persoon tegenover je. Ik had gekozen voor: Kleur, Animaties en emotie Status.
+Mijn demo bestond uit drie verschillende functionaliteiten die ik getest wilde hebben door Eric. Tijdens de eerste test vertelde Eric verschillende opties die je kon gebruiken in chat om emotie over te laten komen aan de persoon tegenover je. Ik had gekozen voor: Kleur, Animaties en emotie Status.
 
 ### Kleur
 
@@ -14,7 +14,7 @@ Dit is hoe chat berichten eruit zien:
 
 ### Animaties
 
-In deze demo wilde ik de emoties naar voren laten komen door middel van animaties. Elke keer wanneer Eric een chat bericht stuurt gaat er een animatie af die zijn emotie weergeeft. Dit moet van te voren gekozen worden uit de emotie opties net zo als bij de kleur. Deze optie vond ik zelf wat lastiger, want het is niet altijd even makkelijk om een emotie te geven aan een animatie.
+In deze demo wilde ik de emoties naar voren laten komen door middel van animaties. Elke keer wanneer Eric een chat bericht stuurt, gaat er een animatie af die zijn emotie weergeeft. Dit moet van te voren gekozen worden uit de emotie opties net zoals bij de kleur. Deze optie vond ik zelf wat lastiger, want het is niet altijd even makkelijk om een emotie te geven aan een animatie.
 
 ![demo_2_gif](https://im6.ezgif.com/tmp/ezgif-6-c622cc266c23.gif)
 
@@ -22,6 +22,6 @@ In deze demo wilde ik de emoties naar voren laten komen door middel van animatie
 
 ### Emotie status
 
-Ik wilde kijken of ik bij elk bericht een status kon geven van Eric zijn emoties. Hoe hij zich op dat moment voelt. Dit werkt weer hetzelfde als de andere demo's, voordat je het bericht verstuurd moet je een emotie hebben gekozen. Daarna komt er een klein bericht onder het orginele bericht van Eric die zijn emotie toont.
+Ik wilde kijken of ik bij elk bericht een status kon geven van Eric zijn emoties. Hoe hij zich op dat moment voelt. Dit werkt weer hetzelfde als de andere demo's, voordat je het bericht verstuurt, moet je een emotie hebben gekozen. Daarna komt er een klein bericht onder het originele bericht van Eric die zijn emotie toont.
 
 <img width="1552" alt="Schermafbeelding 2021-04-15 om 13 42 32" src="https://user-images.githubusercontent.com/40355914/114863762-770d3c00-9df0-11eb-81ea-38a3b23facd7.png">
